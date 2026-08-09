@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-container: #F2E635;
+  --color-on-tertiary-fixed-variant: #454743;
+  --color-inverse-primary: #D0C700;
+  --color-tertiary-fixed-dim: #C6C7C1;
+  --color-secondary-fixed: #E5E2E1;
+  --color-secondary-fixed-dim: #C8C6C5;
+  --color-on-error: #FFFFFF;
+  --color-surface-container-low: #F5F3F3;
+  --color-outline: #757962;
+  --color-inverse-surface: #303031;
+  --color-on-error-container: #93000A;
+  --color-background: #FBF9F9;
+  --color-outline-variant: #C5C9AE;
+  --color-error: #BA1A1A;
+  --color-surface-container-highest: #E3E2E2;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #E1E2DC;
+  --color-primary: #625F00;
+  --color-secondary: #5F5E5E;
+  --color-secondary-container: #E2DFDE;
+  --color-inverse-on-surface: #F2F0F0;
+  --color-tertiary-fixed: #E2E3DD;
+  --color-surface: #FBF9F9;
+  --color-tertiary: #5D5F5B;
+  --color-on-primary: #1A1A00;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-on-primary-container: #1A1A00;
+  --color-primary-fixed-dim: #D0C700;
+  --color-surface-dim: #DBDAD9;
+  --color-on-secondary-container: #636262;
+  --color-surface-container-high: #E9E8E7;
+  --color-surface-tint: #625F00;
+  --color-on-primary-fixed-variant: #4A4700;
+  --color-surface-variant: #E3E2E2;
+  --color-on-secondary: #FFFFFF;
+  --color-on-tertiary-fixed: #1A1C19;
+  --color-error-container: #FFDAD6;
+  --color-on-secondary-fixed: #1C1B1B;
+  --color-surface-bright: #FBF9F9;
+  --color-on-surface-variant: #444934;
+  --color-on-tertiary-container: #626460;
+  --color-on-background: #1B1C1C;
+  --color-on-primary-fixed: #1A1A00;
+  --color-on-surface: #1B1C1C;
+  --color-surface-container: #EFEDED;
+  --color-on-secondary-fixed-variant: #474746;
+
+  --spacing-section-gap: 80px;
+  --spacing-stack-sm: 8px;
+  --spacing-container-max: 1200px;
+  --spacing-stack-md: 16px;
+  --spacing-stack-lg: 48px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 20px;
+
+  --font-body-md: "Montserrat", sans-serif;
+  --font-headline-md: "Montserrat", sans-serif;
+  --font-price-tag: "Montserrat", sans-serif;
+  --font-body-lg: "Montserrat", sans-serif;
+  --font-headline-xl: "Montserrat", sans-serif;
+  --font-label-md: "Montserrat", sans-serif;
+  --font-headline-lg-mobile: "Montserrat", sans-serif;
+  --font-headline-lg: "Montserrat", sans-serif;
+}
+
+@utility text-body-md {
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+@utility text-headline-md {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+@utility text-price-tag {
+  font-size: 16px;
+  line-height: 1;
+  font-weight: 400;
+}
+@utility text-body-lg {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+@utility text-headline-xl {
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+@utility text-label-md {
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+@utility text-headline-lg-mobile {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+@utility text-headline-lg {
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+/* Custom CSS from style.css */
+@layer base {
+  body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--color-background);
+      min-height: max(884px, 100dvh);
+  }
+}
+
+@layer utilities {
+  .dotted-leader {
+      flex-grow: 1;
+      border-bottom: 2px dotted #e5e2e1;
+      margin: 0 10px;
+      position: relative;
+      top: -6px;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #e3e2e2;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #c5c9ae;
+}
